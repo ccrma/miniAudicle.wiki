@@ -1,4 +1,4 @@
-## Getting out the source code
+## Getting the source code
 
 First clone the miniAudicle repo. 
 
