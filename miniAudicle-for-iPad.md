@@ -1,5 +1,3 @@
-# miniAudicle for iPad
-
 ## Getting out the source code
 
 First clone the miniAudicle repo. 
